@@ -18,7 +18,7 @@ type Project = {
   githubUrl?: string;
   tilt: number;
   className: string;
-  clipColor: "pink" | "teal" | "yellow";
+  clipColor: "pink" | "teal" | "yellow"| "purple";
 };
 
 const projects: Project[] = [
@@ -70,13 +70,26 @@ const projects: Project[] = [
     clipColor: "pink",
     className: "md:col-span-1",
   },
+   {
+    title: "Artixio Agency",
+    category: "Landing Page",
+    description:
+      "A colorful and engaging donuts landing page featuring a modern UI and playful visual identity.",
+    tags: ["Branding","Ui" ,"Landing page"],
+    image: project4,
+    liveUrl: "https://www.behance.net/gallery/231531839/Agency-Landing-Page",
+    tilt: 1.5,
+    clipColor: "purple",
+    className: "md:col-span-1",
+  }
 ];
 
-function PaperClip({ color }: { color: "pink" | "teal" | "yellow" }) {
+function PaperClip({ color }: { color: "pink" | "teal" | "yellow"| "purple" }) {
   const colors = {
     pink: "#e84a8a",
     teal: "#0f8a7d",
     yellow: "#f7d77f",
+    purple:"#a94dbc",
   };
 
   return (
