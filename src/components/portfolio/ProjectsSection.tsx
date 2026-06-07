@@ -1,11 +1,12 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, Sparkles, Heart } from "lucide-react";
+import { ExternalLink, Github, Sparkles, Heart, ArrowRight } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 import project1 from "@/assets/Cover Page.jpg";
 import project2 from "@/assets/cover0.jpg";
 import project3 from "@/assets/slice2.jpg";
 import project4 from "@/assets/coverDonuts.jpg";
+import project5 from "@/assets/Artixio.jpg";
 
 
 type Project = {
@@ -47,41 +48,17 @@ const projects: Project[] = [
     className: "md:col-span-1",
   },
   {
-    title: "San3a",
-    category: "Team Leader • Case Study",
-    description:
-      "A platform that helps clients quickly find skilled and trusted craftsmen while providing a smooth booking experience.",
-    tags: ["Case Study", "UX Research", "Mobile App", "Leadership"],
-    image: project3,
-    liveUrl: "https://www.behance.net/gallery/244582277/San3a(Craftsmen-App)",
-    tilt: -1.5,
-    clipColor: "yellow",
-    className: "md:col-span-1",
-  },
-  {
-    title: "Yummy Circles",
-    category: "Landing Page",
-    description:
-      "A colorful and engaging donuts landing page featuring a modern UI and playful visual identity.",
-    tags: ["Food","Ui" ,"Landing page"],
-    image: project4,
-    liveUrl: "https://www.behance.net/gallery/230220809/Donunts-landing-page",
-    tilt: 1.5,
-    clipColor: "pink",
-    className: "md:col-span-1",
-  },
-   {
     title: "Artixio Agency",
-    category: "Landing Page",
+    category: "Landing page",
     description:
-      "A colorful and engaging donuts landing page featuring a modern UI and playful visual identity.",
-    tags: ["Branding","Ui" ,"Landing page"],
-    image: project4,
+      "Agency landing page showcase design services in a clean, minimal layout—highlighting claritystrong visual hierarchy",
+    tags: ["Branding","Agency","Ui" ,"Landing page"],
+    image: project5,
     liveUrl: "https://www.behance.net/gallery/231531839/Agency-Landing-Page",
-    tilt: 1.5,
+    tilt: -1.5,
     clipColor: "purple",
     className: "md:col-span-1",
-  }
+  },
 ];
 
 function PaperClip({ color }: { color: "pink" | "teal" | "yellow"| "purple" }) {
@@ -119,29 +96,25 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         transition={{ type: "spring", stiffness: 150, damping: 14 }}
         className="group relative mx-auto h-full w-full max-w-md pb-6"
       >
-        {/* ورقة كرافت دافئة خلفية بديلة - تتحول لورقة داكنة ناعمة بالليل */}
         <div className="absolute inset-0 bg-[#f4ebd0]/70 dark:bg-[#27272a]/40 rounded-[16px] rotate-2 translate-x-1 translate-y-1 shadow-sm -z-10 border border-neutral-200/40 dark:border-neutral-800/40 transition-colors duration-500" />
 
-        {/* جسم الكارت الرئيسي: بولارويد أبيض دافئ يتحول إلى كارت رمادي داكن ليلي */}
         <div className="relative flex h-full flex-col rounded-[16px] bg-white dark:bg-[#1c1c1e] p-4 pt-7 shadow-[0_10px_25px_rgba(122,90,58,0.05)] dark:shadow-[0_20px_40px_rgba(0,0,0,0.3)] border border-neutral-100 dark:border-neutral-800/60 transition-all duration-500">
           
           <PaperClip color={project.clipColor} />
 
-          {/* البادج الملائم للهوية */}
           <span 
             className="absolute right-4 top-4 px-2.5 py-0.5 rounded-full text-xs font-bold tracking-wider uppercase transition-colors"
             style={{ 
               fontFamily: "var(--font-hand)", 
               fontSize: 14,
               fontWeight:10,
-              color: project.clipColor === "pink" ? "#e84a8a" : project.clipColor === "teal" ? "#0f8a7d" : "#b48912",
-              backgroundColor: project.clipColor === "pink" ? "#fff6f9" : project.clipColor === "teal" ? "#e6f6f4" : "#fdf8e6"
+              color: project.clipColor === "pink" ? "#e84a8a" : project.clipColor === "teal" ? "#0f8a7d" : project.clipColor === "purple"?"#a94dbc":"#b48912",
+              backgroundColor: project.clipColor === "purple" ? "#f2d7f6" :project.clipColor === "pink" ? "#fff6f9" : project.clipColor === "teal" ? "#e6f6f4" : "#fdf8e6"
             }}
           >
             {project.category}
           </span>
 
-          {/* الصورة مؤطرة بنعومة مع تعديل الشفافية بالليل */}
           <div className="relative overflow-hidden rounded-[10px] bg-neutral-50 dark:bg-neutral-900 border border-neutral-100 dark:border-neutral-800/80 mt-2">
             <img
               src={project.image}
@@ -163,7 +136,6 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               {project.description}
             </p>
 
-            {/* التاغات المكتوبة بخط اليد */}
             <div className="mt-4 flex flex-wrap gap-1.5">
               {project.tags.map((tag, tIdx) => (
                 <span
@@ -177,7 +149,6 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               ))}
             </div>
 
-            {/* أزرار تفاعلية */}
             <div className="mt-5 pt-3 border-t border-dashed border-neutral-100 dark:border-neutral-800/60 flex items-center justify-end gap-2">
               {project.githubUrl && (
                 <a
@@ -211,10 +182,8 @@ export function ProjectsSection() {
   return (
     <section className="relative mx-auto max-w-7xl px-4 pb-24 md:pb-32 sm:px-6">
       
-      {/* حاوية اللوحة الرئيسية: تدعم الخلفية الكريمية الفاتحة واللون الرمادي الليلي العميق */}
       <div className="relative overflow-hidden rounded-[24px] px-4 py-12 sm:px-8 sm:py-16 md:px-12 bg-[#fffcf6] dark:bg-[#161618] border border-[rgba(122,90,58,0.1)] dark:border-neutral-800/80 shadow-[0_8px_30px_rgba(122,90,58,0.03)] dark:shadow-[0_25px_50px_rgba(0,0,0,0.4)] transition-all duration-500">
         
-        {/* الشخبطات التزيينية الكيوت */}
         <Sparkles className="pointer-events-none absolute right-12 top-24 h-5 w-5 text-[#0f8a7d]/40 dark:text-[#4ade80]/30 animate-pulse" />
         <Heart className="pointer-events-none absolute left-12 bottom-16 h-5 w-5 text-[#e84a8a]/40 dark:text-[#f472b6]/30 animate-ping" style={{ animationDuration: '4s' }} />
         
@@ -231,7 +200,6 @@ export function ProjectsSection() {
           ★
         </div>
 
-        {/* الهيدر مع دعم كامل للـ Dark Mode */}
         <Reveal>
           <div className="relative mx-auto mb-16 grid max-w-5xl items-center gap-6 md:grid-cols-[1fr_1.2fr]">
             
@@ -245,19 +213,16 @@ export function ProjectsSection() {
               <p className="text-slate-400 dark:text-slate-500 text-xs mt-1.5 font-mono">handcrafted with pixel-perfect love.</p>
             </div>
 
-            {/* كارت ورقة العنوان المتكيف مع الوضع الداكن والنهاري */}
             <motion.div
               initial={{ rotate: -1 }}
               whileHover={{ rotate: 0 }}
               className="relative rounded-2xl bg-white dark:bg-[#1c1c1e] p-6 md:p-8 shadow-[0_8px_20px_rgba(122,90,58,0.04)] border border-neutral-100 dark:border-neutral-800/80 transition-all duration-500"
               style={{
-                // إخفاء خطوط النوت بوك الزرقاء بالداكن لجمالية التصميم
                 backgroundImage: typeof document !== 'undefined' && document.documentElement.classList.contains('dark') 
                   ? 'none' 
                   : "repeating-linear-gradient(to bottom, transparent 0px, transparent 29px, #e8f3f5 30px)",
               }}
             >
-              {/* فتحات الدفتر الدائرية */}
               <div className="absolute left-6 md:left-auto md:right-6 top-4 flex gap-1.5">
                 <span className="block h-2.5 w-2.5 rounded-full bg-[#0f8a7d]/30 dark:bg-[#4ade80]/30" />
                 <span className="block h-2.5 w-2.5 rounded-full bg-[#0f8a7d]/30 dark:bg-[#4ade80]/30" />
@@ -288,6 +253,37 @@ export function ProjectsSection() {
             <ProjectCard key={index} project={project} index={index} />
           ))}
         </div>
+
+        {/* ================= الزرار الجديد المضاف هنا ================= */}
+        <div className="mt-12 flex justify-center relative z-10">
+          <a
+            href="#projects"
+            className="
+              group
+              inline-flex
+              items-center
+              gap-2
+              rounded-full
+              bg-[#0f8a7d]
+              dark:bg-[#4ade80]
+              px-12
+              py-2
+              text-white
+              dark:text-[#0b2512]
+              text-base
+              font-semibold
+              shadow-sm
+              whitespace-nowrap
+              hover:scale-[1.03]
+              transition-all
+            "
+            style={{ fontFamily: "var(--font-hand)",fontSize:24,fontWeight:300 }}
+          >
+            See All MY Work On Behance
+            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+          </a>
+        </div>
+        {/* ========================================================= */}
 
       </div>
     </section>

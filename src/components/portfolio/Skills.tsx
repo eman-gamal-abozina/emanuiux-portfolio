@@ -28,7 +28,7 @@ const stacks = [
   {
     label: "Design ",
     icon: Palette,
-    items: ["Figma"],
+    items: ["Figma","Canva","Photoshop"],
     bg: "bg-[#fff6f9] dark:bg-rose-500/10",
     border: "border-[#e84a8a]/20 dark:border-rose-500/30",
     text: "text-[#e84a8a] dark:text-[#f472b6]"
