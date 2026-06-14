@@ -90,12 +90,15 @@ function PaperClip({ color }: { color: "pink" | "teal" | "yellow"| "purple" }) {
 function ProjectCard({ project, index }: { project: Project; index: number }) {
   return (
     <Reveal i={index}>
-      <motion.div
-        initial={{ rotate: project.tilt }}
-        whileHover={{ rotate: 0, scale: 1.02, y: -6 }}
-        transition={{ type: "spring", stiffness: 150, damping: 14 }}
-        className="group relative mx-auto h-full w-full max-w-md pb-6"
-      >
+<motion.a
+  href={project.liveUrl}
+  target="_blank"
+  rel="noreferrer"
+  initial={{ rotate: project.tilt }}
+  whileHover={{ rotate: 0, scale: 1.02, y: -6 }}
+  transition={{ type: "spring", stiffness: 150, damping: 14 }}
+  className="group relative mx-auto block h-full w-full max-w-md pb-6 cursor-pointer"
+>
         <div className="absolute inset-0 bg-[#f4ebd0]/70 dark:bg-[#27272a]/40 rounded-[16px] rotate-2 translate-x-1 translate-y-1 shadow-sm -z-10 border border-neutral-200/40 dark:border-neutral-800/40 transition-colors duration-500" />
 
         <div className="relative flex h-full flex-col rounded-[16px] bg-white dark:bg-[#1c1c1e] p-4 pt-7 shadow-[0_10px_25px_rgba(122,90,58,0.05)] dark:shadow-[0_20px_40px_rgba(0,0,0,0.3)] border border-neutral-100 dark:border-neutral-800/60 transition-all duration-500">
@@ -173,7 +176,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             </div>
           </div>
         </div>
-      </motion.div>
+      </motion.a>
     </Reveal>
   );
 }
@@ -257,7 +260,9 @@ export function ProjectsSection() {
         {/* ================= الزرار الجديد المضاف هنا ================= */}
         <div className="mt-12 flex justify-center relative z-10">
           <a
-            href="#projects"
+            href="https://www.behance.net/emyabozina"
+            target="_blank"
+            rel="noopener noreferrer"
             className="
               group
               inline-flex
@@ -266,7 +271,7 @@ export function ProjectsSection() {
               rounded-full
               bg-[#0f8a7d]
               dark:bg-[#4ade80]
-              px-12
+              px-6
               py-2
               text-white
               dark:text-[#0b2512]
