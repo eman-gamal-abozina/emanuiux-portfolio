@@ -17,10 +17,9 @@ export const Route = createFileRoute("/")({
 
 export function Index() {
   const [isDark, setIsDark] = useState<boolean>(() => {
-    // محاولة قراءة خيار المستخدم السابق من متصفحه، أو التحقق من تفضيلات جهازه
+    // الثيم الافتراضي هو الـ light، ولا يتحول لـ dark إلا لو المستخدم اختاره بنفسه من قبل
     if (typeof window !== "undefined") {
-      return localStorage.getItem("theme") === "dark" ||
-        (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      return localStorage.getItem("theme") === "dark";
     }
     return false;
   });
