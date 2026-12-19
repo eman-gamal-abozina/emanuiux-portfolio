@@ -14,7 +14,7 @@ type Project = {
   title: string;
   category: string;
   description: string;
-  // tags: string[];
+  tags: string[];
   image: string;
   liveUrl?: string;
   githubUrl?: string;
@@ -29,7 +29,7 @@ const projects: Project[] = [
     category: "Team Work",
     description:
       "WA3e is a mobile application that supports parents of children with ADHD through articles, communities, and access to specialized doctors.",
-    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    tags: [ "Mobile App", "ADHD", "Team Work"],
     image: project1,
     liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
     tilt: 0,
@@ -41,7 +41,7 @@ const projects: Project[] = [
     category: "UI/UX Design",
     description:
       "A coffee ordering mobile app that brings multiple coffee shops together in one place, making it easy to order your favorite drink from home.",
-    // tags: ["UI Design", "Mobile App", "Coffee", "UX"],
+    tags: ["UI Design", "Mobile App", "Coffee"],
     image: project2,
     liveUrl: "https://www.behance.net/gallery/237344775/Coffee-Shop-Mobile-App",
     tilt: 0,
@@ -53,7 +53,7 @@ const projects: Project[] = [
     category: "Landing page",
     description:
       "Agency landing page showcase design services in a clean, minimal layout—highlighting claritystrong visual hierarchy",
-    // tags: ["Branding","Agency","Ui" ,"Landing page"],
+    tags: ["Branding","Agency","Ui" ,"Landing page"],
     image: project3,
     liveUrl: "https://www.behance.net/gallery/231531839/Agency-Landing-Page",
     tilt: 0,
@@ -65,9 +65,21 @@ const projects: Project[] = [
     category: "Eclinical",
     description:
       "EL-NOUR LAB is a laboratory management platform designed to simplify daily operations for laboratory staff while providing patients with easy access to their test results and health information",
-    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    tags: ["case-study", "web", "landing page", " Dashboard"],
     image: project4,
     liveUrl: "https://www.behance.net/gallery/259477723/_",
+    tilt: 0,
+    clipColor: "blue",
+    className: "md:col-span-1",
+  },
+        {
+    title: "Adepta Web",
+    category: "Edu Website",
+    description:
+      "Adepta is e-learning website that teaches arabic and quran to people wo is in uorop from native people",
+    tags: ["Branding", "Web", "Dashboard"],
+    image: project5,
+    liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
     tilt: 0,
     clipColor: "green",
     className: "md:col-span-1",
@@ -77,23 +89,11 @@ const projects: Project[] = [
     category: "Home Service",
     description:
       "Me3yar Eletqan is one from the biggest scope projects i have worked on , it is a home service company that accept orders from cutomers and the company it self assign the craft to the suiable craftmen , he can approve or deny",
-    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    tags: ["Mobile App", "Dashboard", "Home Service app"],
     image: project6,
     liveUrl: "https://www.behance.net/gallery/255896965/_",
     tilt: 0,
     clipColor: "blue",
-    className: "md:col-span-1",
-  },
-      {
-    title: "Adepta Web",
-    category: "Edu Website",
-    description:
-      "Adepta is e-learning website that teaches arabic and quran to people wo is in uorop from native people",
-    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
-    image: project1,
-    liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
-    tilt: 0,
-    clipColor: "green",
     className: "md:col-span-1",
   },
 ];
