@@ -8,9 +8,7 @@ import {
   Server,
   Sparkles,
   Star,
-  Heart,
-  Smile,
-  Download
+  Heart
 } from "lucide-react";
 import { Reveal } from "./Reveal";
 
@@ -185,9 +183,9 @@ export function BentoGrid() {
           </div>
         </Reveal>
 
-        {/* CARD C — Milestones Grid (Fixed SSR document reference issue using Tailwind properties) */}
+        {/* CARD C — Design Process Boxed Workflow */}
         <Reveal i={2} className="md:col-span-6">
-          <div className="relative rounded-2xl bg-white dark:bg-[#1c1c1e] border border-neutral-100 dark:border-neutral-800/80 p-6 md:p-8 shadow-[0_8px_25px_rgba(122,90,58,0.03)] dark:shadow-[0_15px_30px_rgba(0,0,0,0.3)] transition-all duration-500 bg-[repeating-linear-gradient(to_bottom,transparent_0px,transparent_31px,#e8f3f5_32px)] dark:bg-none" style={{ backgroundSize: "100% 32px" }}>
+          <div className="relative rounded-2xl bg-white dark:bg-[#1c1c1e] border border-neutral-100 dark:border-neutral-800/80 p-6 md:p-8 shadow-[0_8px_25px_rgba(122,90,58,0.03)] dark:shadow-[0_15px_30px_rgba(0,0,0,0.3)] transition-all duration-500">
             
             {/* Binder Rings Decor */}
             <div className="absolute right-6 top-4 flex gap-1.5">
@@ -195,127 +193,62 @@ export function BentoGrid() {
               <span className="block h-2 w-2 rounded-full bg-[#0f8a7d]/20 dark:bg-[#4ade80]/20" />
             </div>
 
-            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between relative z-10">
-              <div>
-                <div 
-                  className="flex items-center gap-1.5 text-sm font-bold text-[#e84a8a] dark:text-[#f472b6]"
-                  style={{ fontFamily: "var(--font-hand)" }}
-                >
-                  <Star className="h-4 w-4 text-[#e84a8a] dark:text-[#f472b6]" /> Design Process
-                </div>
-                <h3 
-                  className="mt-2 text-2xl font-bold text-slate-800 dark:text-slate-200 transition-colors"
-                  style={{ fontFamily: "var(--font-hand)", fontSize: 26 }}
-                >
-                  From idea to handoff ✨
-                </h3>
+            <div className="relative z-10 max-w-2xl">
+              <div 
+                className="flex items-center gap-1.5 text-sm font-bold text-[#e84a8a] dark:text-[#f472b6]"
+                style={{ fontFamily: "var(--font-hand)" }}
+              >
+                <Star className="h-4 w-4 text-[#e84a8a] dark:text-[#f472b6]" /> Design Process
               </div>
-              <p className="max-w-md text-sm text-slate-500 dark:text-slate-400 font-sans md:text-right transition-colors">
+              <h3 
+                className="mt-2 text-2xl font-bold text-slate-800 dark:text-slate-200 transition-colors"
+                style={{ fontFamily: "var(--font-hand)", fontSize: 28 }}
+              >
+                From idea to handoff ✨
+              </h3>
+              <p className="mt-1.5 text-sm md:text-base text-slate-600 dark:text-slate-400 font-sans transition-colors">
                 A clear 4-step workflow from understanding your users to handing off dev-ready designs.
               </p>
             </div>
 
-            <div className="relative mt-12 mb-4">
-              {/* Timeline Connector Line */}
+            <div className="relative mt-8">
+              {/* Dashed Connector Line linking the step boxes */}
               <div
                 aria-hidden
-                className="absolute left-4 right-0 top-5 h-px border-t border-dashed border-[#0f8a7d]/30 dark:border-neutral-700 hidden md:block"
+                className="absolute left-8 right-8 top-1/2 -translate-y-1/2 border-t-2 border-dashed border-[#0f8a7d]/30 dark:border-[#4ade80]/25 hidden md:block"
               />
-              
-              <ol className="grid grid-cols-1 gap-6 md:grid-cols-4 relative z-10">
+              <div
+                aria-hidden
+                className="absolute top-6 bottom-6 left-1/2 -translate-x-1/2 border-l-2 border-dashed border-[#0f8a7d]/25 dark:border-[#4ade80]/20 md:hidden"
+              />
+
+              <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4 relative z-10">
                 {milestones.map((m, i) => (
-                  <li key={m.title} className="relative pl-10 md:pl-0">
-                    <div className="absolute left-0 top-0 md:relative md:mb-4 flex items-center">
-                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e6f6f4] dark:bg-neutral-800 border border-[#0f8a7d]/30 dark:border-neutral-700 shadow-2xs transition-all">
-                        <m.icon className="h-4 w-4 text-[#0f8a7d] dark:text-[#4ade80]" />
+                  <li
+                    key={m.title}
+                    className="relative flex flex-col rounded-2xl bg-[#fbf8f2] dark:bg-neutral-900/80 border border-[#0f8a7d]/15 dark:border-neutral-800 p-5 shadow-[0_6px_18px_rgba(122,90,58,0.04)] dark:shadow-none hover:border-[#0f8a7d]/40 dark:hover:border-[#4ade80]/30 transition-all duration-300"
+                  >
+                    <div className="flex items-center justify-between gap-2 mb-3.5">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#e6f6f4] dark:bg-neutral-800 border border-[#0f8a7d]/25 dark:border-neutral-700 shadow-2xs">
+                        <m.icon className="h-5 w-5 text-[#0f8a7d] dark:text-[#4ade80]" />
+                      </span>
+                      <span className="rounded-full bg-[#fff0f5] dark:bg-[#f472b6]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#e84a8a] dark:text-[#f472b6] font-mono">
+                        STEP 0{i + 1}
                       </span>
                     </div>
-                    <div className="text-xs font-bold text-[#e84a8a]/70 dark:text-[#f472b6]/70 font-mono">
-                      📌 STEP 0{i + 1}
-                    </div>
-                    <div 
-                      className="mt-1 font-bold leading-tight text-slate-800 dark:text-slate-200 text-lg transition-colors"
+
+                    <div
+                      className="font-bold leading-snug text-slate-800 dark:text-slate-100 text-xl transition-colors"
                       style={{ fontFamily: "var(--font-hand)" }}
                     >
                       {m.title}
                     </div>
-                    <div className="mt-1 text-xs text-slate-500 dark:text-slate-400 font-sans transition-colors">{m.meta}</div>
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300 font-sans transition-colors">
+                      {m.meta}
+                    </p>
                   </li>
                 ))}
               </ol>
-            </div>
-          </div>
-        </Reveal>
-      </div>
-
-      {/* Personal Biography Section (My Story) */}
-      <div id="story" className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-6">
-        <Reveal className="md:col-span-6">
-          <div className="relative h-full rounded-2xl bg-[#fffcf6] dark:bg-[#161618] border border-[rgba(122,90,58,0.1)] dark:border-neutral-800/80 p-6 md:p-10 shadow-[0_8px_30px_rgba(122,90,58,0.02)] dark:shadow-[0_20px_45px_rgba(0,0,0,0.4)] overflow-hidden transition-all duration-500">
-            
-            {/* Technical grid mapping overlay */}
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-0 opacity-[0.03] dark:opacity-[0.008] transition-opacity duration-500"
-              style={{
-                backgroundImage: "linear-gradient(#7a5a3a 1px, transparent 1px), linear-gradient(90deg, #7a5a3a 1px, transparent 1px)",
-                backgroundSize: "28px 28px",
-              }}
-            />
-
-            {/* Washi Tape Corner Decor */}
-            <div className="absolute -top-3 right-12 w-20 h-5 bg-[#bdebe4]/50 dark:bg-emerald-500/20 rotate-[6deg] transition-colors" />
-
-            <div className="relative z-10">
-              <div 
-                className="flex items-center gap-1.5 text-sm font-bold text-[#0f8a7d] dark:text-[#4ade80]"
-                style={{ fontFamily: "var(--font-hand)" }}
-              >
-                <Smile className="h-4 w-4 text-[#e84a8a] dark:text-[#f472b6]" /> My Story 📖
-              </div>
-              
-              <p 
-                className="mt-5 text-xl leading-relaxed text-slate-800 dark:text-slate-200 md:text-2xl md:leading-[1.5] font-bold transition-colors"
-                style={{ fontFamily: "var(--font-hand)" , fontWeight:550 }}
-              >
-               While I may be a junior with limited experience, I have the  passion for design and a drive to learn and grow. I'm not afraid to bring fresh perspectives and creativity to the table, and I'm committed to constantly improving my skills.
-
-I know it may be a challenge to take a chance on me, but I believe that with my potential and dedication,I can become  <span className="text-[#e84a8a] dark:text-[#f472b6] italic">the best junior designer you could hire</span>;
-              </p>
-{/*               
-              <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-400 font-sans md:text-lg transition-colors">
-                That realization is exactly what drew me into Full-Stack Development and UI/UX architecture. I am genuinely passionate about reducing cognitive load for everyday users, upholding inclusive global accessibility standards (WCAG), and crafting warm, frictionless digital journeys that feel like absolute second nature.
-              </p> */}
-
-              {/* Resume Interactive Sticker Component */}
-              <div className="mt-8 flex justify-start">
-                <motion.a
-                  href="/Eman_Gamal_Resume.pdf"
-                  download="Eman_Gamal_Resume.pdf"
-                  initial={{ rotate: -2 }}
-                  whileHover={{ rotate: 1, scale: 1.04, y: -3 }}
-                  whileTap={{ scale: 0.98 }}
-                  className="relative inline-flex items-center gap-3.5 bg-[#fff3a8] dark:bg-amber-500/10 border-2 border-dashed border-[#b48912]/40 dark:border-amber-500/30 px-5 py-3 rounded-xl shadow-xs cursor-pointer group z-20 transition-all duration-500"
-                >
-                  {/* Sticker Overlay Shadow Strap */}
-                  <div className="absolute -top-2.5 left-1/2 -translate-x-1/2 w-16 h-4.5 bg-[#e84a8a]/20 dark:bg-rose-500/20 rotate-[1deg] pointer-events-none transition-colors" />
-                  
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-neutral-800 text-[#b48912] dark:text-[#fbbf24] shadow-3xs group-hover:scale-105 transition-all">
-                    <Download className="h-4 w-4 animate-bounce" style={{ animationDuration: '2.5s' }} />
-                  </span>
-                  
-                  <div className="text-left">
-                    <span 
-                      className="block text-base font-bold text-slate-800 dark:text-slate-200 leading-none transition-colors" 
-                      style={{ fontFamily: "var(--font-hand)", fontSize: 17 }}
-                    >
-                      Grab my Resume? 📄
-                    </span>
-                    <span className="text-[11px] text-[#b48912]/90 dark:text-amber-500/80 font-mono font-bold mt-0.5 block transition-colors">// Click to download PDF</span>
-                  </div>
-                </motion.a>
-              </div>
-
             </div>
           </div>
         </Reveal>

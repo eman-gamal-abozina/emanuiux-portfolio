@@ -220,11 +220,6 @@ export function ProjectsSection() {
               initial={{ rotate: -1 }}
               whileHover={{ rotate: 0 }}
               className="relative rounded-2xl bg-white dark:bg-[#1c1c1e] p-6 md:p-8 shadow-[0_8px_20px_rgba(122,90,58,0.04)] border border-neutral-100 dark:border-neutral-800/80 transition-all duration-500"
-              style={{
-                backgroundImage: typeof document !== 'undefined' && document.documentElement.classList.contains('dark') 
-                  ? 'none' 
-                  : "repeating-linear-gradient(to bottom, transparent 0px, transparent 29px, #e8f3f5 30px)",
-              }}
             >
               <div className="absolute left-6 md:left-auto md:right-6 top-4 flex gap-1.5">
                 <span className="block h-2.5 w-2.5 rounded-full bg-[#0f8a7d]/30 dark:bg-[#4ade80]/30" />

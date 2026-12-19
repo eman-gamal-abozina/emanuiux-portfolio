@@ -12,16 +12,6 @@ export function Footer() {
         <div 
           className="relative overflow-hidden rounded-[24px] bg-[#fffcf6] dark:bg-[#161618] border border-[rgba(122,90,58,0.12)] dark:border-neutral-800/80 p-8 md:p-14 shadow-[0_12px_40px_rgba(122,90,58,0.04)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.4)] transition-colors duration-500"
         >
-          {/* خلفية شبكة الدفتر: تقليل الشفافية بالداكن لراحة العين */}
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0 opacity-[0.02] dark:opacity-[0.008] transition-opacity duration-500"
-            style={{
-              backgroundImage: "linear-gradient(#7a5a3a 1px, transparent 1px), linear-gradient(90deg, #7a5a3a 1px, transparent 1px)",
-              backgroundSize: "32px 32px",
-            }}
-          />
-
           {/* طابع بريدي زينة: يتحول لقصاصة داكنة منقطة بالوردي المضيء */}
           <div className="absolute right-8 top-8 hidden md:flex h-16 w-16 items-center justify-center rounded-lg border-2 border-dashed border-[#e84a8a]/30 dark:border-[#f472b6]/30 bg-[#fff3a8]/30 dark:bg-[#f472b6]/5 text-[#e84a8a]/40 dark:text-[#f472b6]/50 rotate-12 transition-all">
             <Sparkles className="h-6 w-6" />

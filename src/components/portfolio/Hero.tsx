@@ -64,17 +64,6 @@ export function Hero() {
             lg:order-1
           "
         >
-          {/* خطوط الدفتر الخلفية اللطيفة */}
-          <div className="absolute inset-0 rounded-2xl opacity-[0.35] dark:opacity-0 pointer-events-none overflow-hidden transition-opacity">
-            <div
-              className="h-full w-full"
-              style={{
-                backgroundImage:
-                  "repeating-linear-gradient(to bottom, transparent 0px, transparent 31px, #d9e8f0 32px)",
-              }}
-            />
-          </div>
-
           <div className="relative z-10 text-center lg:text-left">
             <p className="mt-2 text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 font-sans transition-colors">
               Not the most experienced designer yet, but definitely one of the most eager to learn.
