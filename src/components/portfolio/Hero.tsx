@@ -4,7 +4,7 @@ import portrait from "@/assets/me2.png";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden min-h-screen flex items-center justify-center px-4 py-24 md:py-32">
+    <section className="relative overflow-hidden flex items-center justify-center px-4 pt-28 pb-12 md:pt-32 md:pb-16">
 
       {/* doodles - شخبطات متحركة بلطف حول الشاشة مع دعم درجات النيون في الليل */}
       <div className="absolute inset-0 pointer-events-none select-none">
@@ -36,8 +36,8 @@ export function Hero() {
         </div>
       </div>
 
-      {/* الحاوية الرئيسية: تحولت إلى Grid يفتح يمين وشمال في الشاشات الكبيرة */}
-      <div className="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-12 items-center justify-items-center z-10">
+      {/* الحاوية الرئيسية: محاذاة متساوية بين النص والصورة */}
+      <div className="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center lg:items-start justify-items-center z-10">
 
         {/* الجانب الأيسر (أو الأول في الموبايل): نص كبير وواضح مباشرة على الخلفية */}
         <motion.div
@@ -137,20 +137,20 @@ export function Hero() {
             </div>
         </motion.div>
 
-        {/* الجانب الأيمن: يحتوي على شريطة الاسم، الصورة، والعبارة السفلية مجمعين معاً */}
-        <div className="flex flex-col items-center w-full max-w-sm lg:order-2">
+        {/* الجانب الأيمن: شريطة الاسم المصغرة، الصورة بارتفاع متوازن، والعبارة السفلية */}
+        <div className="flex flex-col items-center w-full max-w-[330px] lg:order-2">
           
-          {/* sticky note - شريطة الاسم بقيت في مكانها فوق الصورة تماماً */}
+          {/* sticky note - شريطة الاسم مصغرة ومتناسقة */}
           <motion.div
-            initial={{ opacity: 0, y: -20, rotate: -8 }}
-            animate={{ opacity: 1, y: 0, rotate: -4 }}
+            initial={{ opacity: 0, y: -20, rotate: -6 }}
+            animate={{ opacity: 1, y: 0, rotate: -3 }}
             transition={{ duration: 0.6 }}
-            className="relative z-20 mb-8"
+            className="relative z-20 mb-4"
           >
-            <div className="absolute -top-2 left-12 w-16 h-5 bg-[#f7d77f]/60 dark:bg-amber-500/30 rotate-[--8deg] rounded-xs transition-colors" />
-            <div className="bg-[#fff3a8] dark:bg-[#eab308]/20 border dark:border-amber-500/30 px-6 py-3 md:px-8 md:py-4 rounded-xl shadow-[0_4px_12px_rgba(122,90,58,0.05)] dark:shadow-[0_8px_25px_rgba(0,0,0,0.3)] transition-all">
+            <div className="absolute -top-2 left-8 w-12 h-4 bg-[#f7d77f]/60 dark:bg-amber-500/30 rotate-[-8deg] rounded-xs transition-colors" />
+            <div className="bg-[#fff3a8] dark:bg-[#eab308]/20 border dark:border-amber-500/30 px-4 py-1.5 md:px-5 md:py-2 rounded-xl shadow-[0_4px_12px_rgba(122,90,58,0.05)] dark:shadow-[0_8px_25px_rgba(0,0,0,0.3)] transition-all">
               <p
-                className="text-[#0f8a7d] dark:text-[#4ade80] text-3xl md:text-4xl font-bold transition-colors whitespace-nowrap"
+                className="text-[#0f8a7d] dark:text-[#4ade80] text-xl md:text-2xl font-bold transition-colors whitespace-nowrap"
                 style={{ fontFamily: "var(--font-hand)", fontWeight: 4 }}
               >
                 hey, i'm eman ✨
@@ -176,9 +176,9 @@ export function Hero() {
               bg-white
               dark:bg-[#1c1c1e]
               p-3
-              pb-6
-              md:p-4
-              md:pb-7
+              pb-4
+              md:p-3.5
+              md:pb-5
               rounded-xl
               shadow-[0_20px_40px_rgba(122,90,58,0.08)]
               dark:shadow-[0_25px_50px_rgba(0,0,0,0.5)]
@@ -189,39 +189,39 @@ export function Hero() {
               duration-500
             "
           >
-            <div className="absolute -top-2.5 left-8 h-4.5 w-20 bg-[#f7cfd9]/70 dark:bg-rose-500/20 rotate-[-8deg] rounded-xs transition-colors" />
-            <div className="absolute -top-2.5 right-8 h-4.5 w-18 bg-[#bdebe4]/70 dark:bg-emerald-500/20 rotate-[6deg] rounded-xs transition-colors" />
+            <div className="absolute -top-2.5 left-8 h-4 w-16 bg-[#f7cfd9]/70 dark:bg-rose-500/20 rotate-[-8deg] rounded-xs transition-colors" />
+            <div className="absolute -top-2.5 right-8 h-4 w-16 bg-[#bdebe4]/70 dark:bg-emerald-500/20 rotate-[6deg] rounded-xs transition-colors" />
 
             <div className="overflow-hidden rounded-lg bg-[#fdfaf3] dark:bg-[#141416] transition-colors">
               <img
                 src={portrait}
                 alt="Eman"
-                className="w-full aspect-[4.5/6.9] object-cover"
+                className="w-full aspect-[4/4.2] object-cover object-top"
               />
             </div>
 
             <p
-              className="text-center mt-4 md:mt-5 text-[#0f8a7d] dark:text-[#4ade80] text-2xl md:text-3xl font-bold transition-colors"
+              className="text-center mt-3 text-[#0f8a7d] dark:text-[#4ade80] text-xl md:text-2xl font-bold transition-colors"
               style={{ fontFamily: "var(--font-hand)" }}
             >
               Junior UX/UI Designer🎨
             </p>
           </motion.div>
 
-          {/* bottom note - العبارة الأخيرة نزلت تحت صورتك بالظبط وبنفس الستايل */}
-          <motion.p
+          {/* bottom note */}
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6 }}
-            className="mt-6 md:mt-8 text-[#0f8a7d] dark:text-[#4ade80] text-center px-4 transition-colors"
+            className="mt-4 text-[#0f8a7d] dark:text-[#4ade80] text-center px-2 transition-colors"
             style={{
               fontFamily: "var(--font-hand)",
-              fontSize: "1.25rem",
+              fontSize: "1.1rem",
               fontWeight: 400
             }}
           >
-            <p>a designer who collects memories, ideas & tiny details ♡</p>
-          </motion.p>
+            <p>a designer who collects memories, ideas &amp; tiny details ♡</p>
+          </motion.div>
 
         </div>
 

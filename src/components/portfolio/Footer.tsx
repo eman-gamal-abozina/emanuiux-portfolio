@@ -6,7 +6,7 @@ const MAILTO =
 
 export function Footer() {
   return (
-    <footer id="contact" className="relative mx-auto max-w-7xl px-4 pb-20 sm:px-6">
+    <footer id="contact" className="relative mx-auto max-w-7xl px-4 pt-10 pb-16 md:pt-14 md:pb-20 sm:px-6">
       <Reveal>
         {/* صندوق الـ Footer: يدعم الآن اللون الداكن للورق والحدود الليلية */}
         <div 

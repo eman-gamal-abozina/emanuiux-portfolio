@@ -74,11 +74,11 @@ const milestones = [
 
 export function BentoGrid() {
   return (
-    <section id="bento" className="relative mx-auto max-w-7xl px-4 py-24 md:py-32 sm:px-6">
+    <section id="bento" className="relative mx-auto max-w-7xl px-4 py-10 md:py-14 sm:px-6">
       
       {/* Section Header */}
       <Reveal>
-        <div className="mx-auto mb-16 max-w-2xl text-center">
+        <div className="mx-auto mb-10 max-w-2xl text-center">
           <span 
             className="inline-flex items-center gap-2 rounded-full bg-[#e6f6f4] dark:bg-[#4ade80]/10 border border-[#0f8a7d]/20 dark:border-[#4ade80]/30 px-4 py-1.5 text-sm font-medium text-[#0f8a7d] dark:text-[#4ade80] transition-colors"
             style={{ fontFamily: "var(--font-hand)" }}

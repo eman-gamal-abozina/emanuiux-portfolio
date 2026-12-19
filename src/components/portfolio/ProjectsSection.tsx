@@ -31,7 +31,7 @@ const projects: Project[] = [
     tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
     image: project1,
     liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
-    tilt: -2,
+    tilt: 0,
     clipColor: "pink",
     className: "md:col-span-1",
   },
@@ -43,7 +43,7 @@ const projects: Project[] = [
     tags: ["UI Design", "Mobile App", "Coffee", "UX"],
     image: project2,
     liveUrl: "https://www.behance.net/gallery/237344775/Coffee-Shop-Mobile-App",
-    tilt: 2,
+    tilt: 0,
     clipColor: "teal",
     className: "md:col-span-1",
   },
@@ -55,8 +55,44 @@ const projects: Project[] = [
     tags: ["Branding","Agency","Ui" ,"Landing page"],
     image: project5,
     liveUrl: "https://www.behance.net/gallery/231531839/Agency-Landing-Page",
-    tilt: -1.5,
+    tilt: 0,
     clipColor: "purple",
+    className: "md:col-span-1",
+  },
+    {
+    title: "Adepta Web",
+    category: "Edu Website",
+    description:
+      "Adepta is e-learning website that teaches arabic and quran to people wo is in uorop from native people",
+    tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    image: project1,
+    liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
+    tilt: 0,
+    clipColor: "pink",
+    className: "md:col-span-1",
+  },
+      {
+    title: "Me3yar Elqan",
+    category: "Home Service",
+    description:
+      "Me3yar Eletqan is one from the biggest scope projects i have worked on , it is a home service company that accept orders from cutomers and the company it self assign the craft to the suiable craftmen , he can approve or deny",
+    tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    image: project1,
+    liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
+    tilt: 0,
+    clipColor: "pink",
+    className: "md:col-span-1",
+  },
+      {
+    title: "Adepta Web",
+    category: "Edu Website",
+    description:
+      "Adepta is e-learning website that teaches arabic and quran to people wo is in uorop from native people",
+    tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    image: project1,
+    liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
+    tilt: 0,
+    clipColor: "pink",
     className: "md:col-span-1",
   },
 ];
@@ -183,7 +219,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
 export function ProjectsSection() {
   return (
-    <section className="relative mx-auto max-w-7xl px-4 pb-24 md:pb-32 sm:px-6">
+    <section id="work" className="relative mx-auto max-w-7xl px-4 py-10 md:py-14 sm:px-6">
       
       <div className="relative overflow-hidden rounded-[24px] px-4 py-12 sm:px-8 sm:py-16 md:px-12 bg-[#fffcf6] dark:bg-[#161618] border border-[rgba(122,90,58,0.1)] dark:border-neutral-800/80 shadow-[0_8px_30px_rgba(122,90,58,0.03)] dark:shadow-[0_25px_50px_rgba(0,0,0,0.4)] transition-all duration-500">
         
@@ -192,56 +228,31 @@ export function ProjectsSection() {
         
         <div
           className="absolute left-[5%] top-[40%] text-[#f7d77f]/40 dark:text-amber-500/20 select-none hidden md:block transition-colors"
-          style={{ fontFamily: "var(--font-hand)", fontSize: "2.5rem" }}
+          style={{ fontFamily: "var(--font-hand)", fontSize: "4rem" }}
         >
           ✿
         </div>
         <div
           className="absolute right-[6%] bottom-[30%] text-[#0f8a7d]/20 dark:text-[#4ade80]/10 select-none hidden md:block transition-colors"
-          style={{ fontFamily: "var(--font-hand)", fontSize: "3rem" }}
+          style={{ fontFamily: "var(--font-hand)", fontSize: "4rem" }}
         >
           ★
         </div>
 
         <Reveal>
-          <div className="relative mx-auto mb-16 grid max-w-5xl items-center gap-6 md:grid-cols-[1fr_1.2fr]">
-            
-            <div className="relative hidden md:flex flex-col items-start justify-center h-full pl-4">
-              <span
-                className="text-[#e84a8a] dark:text-[#f472b6] tracking-widest uppercase font-bold transition-colors"
-                style={{ fontFamily: "var(--font-hand)", fontSize: 18 }}
-              >
-                ✿ My Creative Showcase ✿
-              </span>
-              <p className="text-slate-400 dark:text-slate-500 text-xs mt-1.5 font-mono">handcrafted with pixel-perfect love.</p>
-            </div>
-
-            <motion.div
-              initial={{ rotate: -1 }}
-              whileHover={{ rotate: 0 }}
-              className="relative rounded-2xl bg-white dark:bg-[#1c1c1e] p-6 md:p-8 shadow-[0_8px_20px_rgba(122,90,58,0.04)] border border-neutral-100 dark:border-neutral-800/80 transition-all duration-500"
+          <div className="relative mb-10 max-w-2xl">
+            <h2
+              className="text-4xl leading-none text-[#0f8a7d] dark:text-[#4ade80] font-bold transition-colors"
+              style={{ fontFamily: "var(--font-hand)" }}
             >
-              <div className="absolute left-6 md:left-auto md:right-6 top-4 flex gap-1.5">
-                <span className="block h-2.5 w-2.5 rounded-full bg-[#0f8a7d]/30 dark:bg-[#4ade80]/30" />
-                <span className="block h-2.5 w-2.5 rounded-full bg-[#0f8a7d]/30 dark:bg-[#4ade80]/30" />
-              </div>
-              
-              <h2
-                className="text-4xl leading-none text-[#0f8a7d] dark:text-[#4ade80] font-bold transition-colors"
-                style={{ fontFamily: "var(--font-hand)" }}
-              >
-                Selected Work
-                <br />
-                <span className="text-[#e84a8a] dark:text-[#f472b6] text-3xl md:text-4xl italic">Digital Crafts 🎨</span>
-              </h2>
-              
-              <p
-                className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-400 max-w-xl font-sans transition-colors"
-              >
-                Here is a collection of my favorite engineering and interface experiments. Each project tells a story of an explicit creative hurdle solved by balancing intuitive, user-centered aesthetics with highly organized, scalable code.
-              </p>
-            </motion.div>
+              Selected Work
+              <br />
+              <span className="text-[#e84a8a] dark:text-[#f472b6] text-3xl md:text-4xl italic">Digital Crafts 🎨</span>
+            </h2>
 
+            <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-400 font-sans transition-colors">
+              A curated collection of UI/UX case studies and product designs — balancing user needs, clear flows, and thoughtful visual craft.
+            </p>
           </div>
         </Reveal>
 

@@ -278,7 +278,7 @@ export function BehindThePixels() {
   return (
     <section
       id="about"
-      className="relative mx-auto max-w-7xl px-4 pb-24 md:pb-28 sm:px-6"
+      className="relative mx-auto max-w-7xl px-4 py-10 md:py-14 sm:px-6"
     >
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_1.15fr] items-stretch">
         {/* Left: My Story + Resume */}

@@ -29,7 +29,7 @@ export function Nav() {
         
         {/* Navigation links with personalized handwritten layout */}
         <a 
-          href="#bento" 
+          href="#work" 
           className="hidden rounded-full px-3 py-1.5 text-slate-500 dark:text-slate-400 transition-colors hover:text-[#0f8a7d] dark:hover:text-[#4ade80] sm:block"
           style={{ fontFamily: "var(--font-hand)", fontSize: 16, fontWeight: 600 }}
         >
