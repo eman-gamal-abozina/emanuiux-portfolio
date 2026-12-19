@@ -240,8 +240,8 @@ function MyStoryCard() {
         {/* Resume Interactive Sticker Component */}
         <div className="relative z-10 mt-8 flex justify-start">
           <motion.a
-            href="/Eman_Gamal_Resume.pdf"
-            download="Eman_Gamal_Resume.pdf"
+            href="https://drive.google.com/file/d/1iDVFZQehQr8bn4UGZtAfmq1L0EgBXUSb/view?usp=sharing"
+            download=""
             initial={{ rotate: -2 }}
             whileHover={{ rotate: 1, scale: 1.04, y: -3 }}
             whileTap={{ scale: 0.98 }}

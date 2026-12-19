@@ -80,7 +80,7 @@ export function Hero() {
           {/* أزرار التفاعل */}
           <div className="flex flex-wrap justify-center lg:justify-start gap-3.5 mt-7">
               <a
-                href="#projects"
+                href="#work"
                 className="
                   group
                   inline-flex

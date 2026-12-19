@@ -2,24 +2,25 @@ import { motion } from "framer-motion";
 import { ExternalLink, Github, Sparkles, Heart, ArrowRight } from "lucide-react";
 import { Reveal } from "./Reveal";
 
-import project1 from "@/assets/Cover Page.jpg";
-import project2 from "@/assets/cover0.jpg";
-import project3 from "@/assets/slice2.jpg";
-import project4 from "@/assets/coverDonuts.jpg";
-import project5 from "@/assets/Artixio.jpg";
+import project1 from "@/assets/wa3e.jpg";
+import project2 from "@/assets/cafehaty.jpg";
+import project3 from "@/assets/Artixio.jpg";
+import project4 from "@/assets/elnoor.png";
+import project5 from "@/assets/adepta.png";
+import project6 from "@/assets/me3yar.png"
 
 
 type Project = {
   title: string;
   category: string;
   description: string;
-  tags: string[];
+  // tags: string[];
   image: string;
   liveUrl?: string;
   githubUrl?: string;
   tilt: number;
   className: string;
-  clipColor: "pink" | "teal" | "yellow"| "purple";
+  clipColor: "pink" | "teal" | "yellow"| "purple" | "green" |"blue";
 };
 
 const projects: Project[] = [
@@ -28,7 +29,7 @@ const projects: Project[] = [
     category: "Team Work",
     description:
       "WA3e is a mobile application that supports parents of children with ADHD through articles, communities, and access to specialized doctors.",
-    tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
     image: project1,
     liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
     tilt: 0,
@@ -40,7 +41,7 @@ const projects: Project[] = [
     category: "UI/UX Design",
     description:
       "A coffee ordering mobile app that brings multiple coffee shops together in one place, making it easy to order your favorite drink from home.",
-    tags: ["UI Design", "Mobile App", "Coffee", "UX"],
+    // tags: ["UI Design", "Mobile App", "Coffee", "UX"],
     image: project2,
     liveUrl: "https://www.behance.net/gallery/237344775/Coffee-Shop-Mobile-App",
     tilt: 0,
@@ -52,23 +53,23 @@ const projects: Project[] = [
     category: "Landing page",
     description:
       "Agency landing page showcase design services in a clean, minimal layout—highlighting claritystrong visual hierarchy",
-    tags: ["Branding","Agency","Ui" ,"Landing page"],
-    image: project5,
+    // tags: ["Branding","Agency","Ui" ,"Landing page"],
+    image: project3,
     liveUrl: "https://www.behance.net/gallery/231531839/Agency-Landing-Page",
     tilt: 0,
     clipColor: "purple",
     className: "md:col-span-1",
   },
     {
-    title: "Adepta Web",
-    category: "Edu Website",
+    title: "El-NOUR Lab",
+    category: "Eclinical",
     description:
-      "Adepta is e-learning website that teaches arabic and quran to people wo is in uorop from native people",
-    tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
-    image: project1,
-    liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
+      "EL-NOUR LAB is a laboratory management platform designed to simplify daily operations for laboratory staff while providing patients with easy access to their test results and health information",
+    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    image: project4,
+    liveUrl: "https://www.behance.net/gallery/259477723/_",
     tilt: 0,
-    clipColor: "pink",
+    clipColor: "green",
     className: "md:col-span-1",
   },
       {
@@ -76,11 +77,11 @@ const projects: Project[] = [
     category: "Home Service",
     description:
       "Me3yar Eletqan is one from the biggest scope projects i have worked on , it is a home service company that accept orders from cutomers and the company it self assign the craft to the suiable craftmen , he can approve or deny",
-    tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
-    image: project1,
-    liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
+    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    image: project6,
+    liveUrl: "https://www.behance.net/gallery/255896965/_",
     tilt: 0,
-    clipColor: "pink",
+    clipColor: "blue",
     className: "md:col-span-1",
   },
       {
@@ -88,21 +89,23 @@ const projects: Project[] = [
     category: "Edu Website",
     description:
       "Adepta is e-learning website that teaches arabic and quran to people wo is in uorop from native people",
-    tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
+    // tags: ["UI/UX", "Mobile App", "ADHD", "Team Work"],
     image: project1,
     liveUrl: "https://www.behance.net/gallery/233388907/Wa3ei-(ADHD-App)",
     tilt: 0,
-    clipColor: "pink",
+    clipColor: "green",
     className: "md:col-span-1",
   },
 ];
 
-function PaperClip({ color }: { color: "pink" | "teal" | "yellow"| "purple" }) {
+function PaperClip({ color }: { color: "pink" | "teal" | "yellow"| "purple" | "blue" | "green"}) {
   const colors = {
     pink: "#e84a8a",
     teal: "#0f8a7d",
     yellow: "#f7d77f",
     purple:"#a94dbc",
+    green: "#0b4e46",
+    blue:"#2f63ca"
   };
 
   return (
@@ -300,3 +303,8 @@ export function ProjectsSection() {
     </section>
   );
 }
+// 
+// 
+// // git add .
+// git commit -m "وصف التعديل"
+// git push origin main
