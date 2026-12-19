@@ -39,46 +39,46 @@ export function Hero() {
       {/* الحاوية الرئيسية: تحولت إلى Grid يفتح يمين وشمال في الشاشات الكبيرة */}
       <div className="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-12 items-center justify-items-center z-10">
 
-        {/* الجانب الأيسر (أو الأول في الموبايل): كارت النوت بوك الكبير المخطط */}
+        {/* الجانب الأيسر (أو الأول في الموبايل): نص كبير وواضح مباشرة على الخلفية */}
         <motion.div
-          initial={{ opacity: 0, y: 20, rotate: 2 }}
-          animate={{ opacity: 1, y: 0, rotate: 1 }}
-          transition={{ delay: 0.2, type: "spring" }}
-          className="
-            relative
-            max-w-xl
-            w-full
-            bg-white
-            dark:bg-[#1c1c1e]
-            rounded-2xl
-            shadow-[0_10px_30px_rgba(122,90,58,0.05)]
-            dark:shadow-[0_20px_45px_rgba(0,0,0,0.4)]
-            border border-neutral-100/80
-            dark:border-neutral-800
-            px-5
-            py-6
-            md:px-8
-            md:py-8
-            transition-colors
-            duration-500
-            lg:order-1
-          "
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.15, type: "spring", stiffness: 120 }}
+          className="relative max-w-xl w-full lg:order-1 text-center lg:text-left"
         >
-          <div className="relative z-10 text-center lg:text-left">
-            <p className="mt-2 text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 font-sans transition-colors">
-              Not the most experienced designer yet, but definitely one of the most eager to learn.
-              looking for an opportunity to grow, contribute and innovate.
-            </p>
+          <span
+            className="inline-flex items-center gap-1.5 rounded-full bg-[#e6f6f4] dark:bg-[#4ade80]/10 border border-[#0f8a7d]/20 dark:border-[#4ade80]/25 px-3.5 py-1 text-xs font-bold text-[#0f8a7d] dark:text-[#4ade80] transition-colors"
+            style={{ fontFamily: "var(--font-hand)", fontSize: 14 }}
+          >
+            ✦ Product &amp; UI/UX Designer
+          </span>
 
-            <p
-              className="mt-4 text-[#e84a8a] dark:text-[#f472b6] text-lg md:text-xl font-bold transition-colors"
-              style={{ fontFamily: "var(--font-hand)" }}
-            >
-              welcome to my little scrapbook ✨
-            </p>
+          <h1 className="mt-5 text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight leading-[1.12] text-slate-900 dark:text-slate-100 transition-colors">
+            Turning complex ideas into{" "}
+            <span className="relative inline-block text-[#e84a8a] dark:text-[#f472b6]">
+              clear, human
+              <span
+                aria-hidden
+                className="pointer-events-none absolute -bottom-1 left-0 right-0 h-2 rounded-full bg-[#fff3a8]/80 dark:bg-[#f472b6]/20 -z-10"
+              />
+            </span>{" "}
+            experiences.
+          </h1>
 
-            {/* أزرار التفاعل */}
-            <div className="flex flex-wrap justify-center lg:justify-start gap-3.5 mt-6 md:mt-8">
+          <p className="mt-5 text-slate-600 dark:text-slate-300 text-base sm:text-lg md:text-[1.15rem] leading-relaxed max-w-xl mx-auto lg:mx-0 font-sans transition-colors">
+            I blend user research, clean visual design, and a CS background to design
+            intuitive web &amp; mobile products — from first sketch to dev handoff.
+          </p>
+
+          <p
+            className="mt-4 text-[#0f8a7d] dark:text-[#4ade80] text-lg md:text-xl font-bold transition-colors"
+            style={{ fontFamily: "var(--font-hand)" }}
+          >
+            welcome to my little scrapbook ✨
+          </p>
+
+          {/* أزرار التفاعل */}
+          <div className="flex flex-wrap justify-center lg:justify-start gap-3.5 mt-7">
               <a
                 href="#projects"
                 className="
@@ -135,7 +135,6 @@ export function Hero() {
                 Read My Story
               </a>
             </div>
-          </div>
         </motion.div>
 
         {/* الجانب الأيمن: يحتوي على شريطة الاسم، الصورة، والعبارة السفلية مجمعين معاً */}
