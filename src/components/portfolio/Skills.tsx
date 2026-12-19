@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import {
   Code2,
-  GraduationCap,
+  PackageCheck,
   Palette,
+  PenTool,
+  Search,
   Server,
   Sparkles,
   Star,
-  Users,
-  Crown,
   Heart,
   Smile,
   Download
@@ -53,24 +53,24 @@ const stacks = [
 
 const milestones = [
   {
-    icon: GraduationCap,
-    title: "Computer Science Undergraduate",
-    meta: "Benha University · Expected 2027",
+    icon: Search,
+    title: "Discovery & Research",
+    meta: "Understanding your users, goals & pain points.",
   },
   {
-    icon: Users,
-    title: "Full-Stack Web Developer",
-    meta: "Architecting End-to-End Scalable Systems",
+    icon: PenTool,
+    title: "Sketch & Wireframes",
+    meta: "Mapping user flows & clear screen structure.",
   },
   {
-    icon: Sparkles,
-    title: "Programming Instructor",
-    meta: "Teaching Kids the Logic of Programming",
+    icon: Palette,
+    title: "Visual UI Design",
+    meta: "Crafting clean interfaces & interactive prototypes.",
   },
   {
-    icon: Crown,
-    title: "DEPI Graduate",
-    meta: "UI/UX & Web Team Leader Designation",
+    icon: PackageCheck,
+    title: "Developer Handoff",
+    meta: "Organized Figma specs & assets ready to build.",
   },
 ];
 
@@ -201,17 +201,17 @@ export function BentoGrid() {
                   className="flex items-center gap-1.5 text-sm font-bold text-[#e84a8a] dark:text-[#f472b6]"
                   style={{ fontFamily: "var(--font-hand)" }}
                 >
-                  <Star className="h-4 w-4 text-[#e84a8a] dark:text-[#f472b6]" /> Milestones
+                  <Star className="h-4 w-4 text-[#e84a8a] dark:text-[#f472b6]" /> Design Process
                 </div>
                 <h3 
                   className="mt-2 text-2xl font-bold text-slate-800 dark:text-slate-200 transition-colors"
                   style={{ fontFamily: "var(--font-hand)", fontSize: 26 }}
                 >
-                  Small constellations of progress ✨
+                  From idea to handoff ✨
                 </h3>
               </div>
               <p className="max-w-md text-sm text-slate-500 dark:text-slate-400 font-sans md:text-right transition-colors">
-                Every single checkpoint in my learning curve taught me a fresh approach to communicating with systems, interfaces, and humans.
+                A clear 4-step workflow from understanding your users to handing off dev-ready designs.
               </p>
             </div>
 
