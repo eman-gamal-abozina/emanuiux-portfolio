@@ -28,6 +28,9 @@ export function AmbientBackground() {
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-background transition-colors duration-500">
       
+      {/* Dynamic Notebook sketch grid built directly from the Tailwind v4 custom theme classes */}
+      <div className="absolute inset-0 grid-bg opacity-[0.7] dark:opacity-[0.4] transition-opacity duration-500" />
+      
       {/* Vignette overlay acting as a soft physical desk lamp shadow across screen edges */}
       <div
         className="absolute inset-0 transition-all duration-500"
