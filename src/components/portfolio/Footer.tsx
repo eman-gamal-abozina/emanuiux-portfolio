@@ -64,8 +64,8 @@ export function Footer() {
             <div className="space-y-3.5">
               <SocialRow icon={<Mail className="h-4 w-4" />} label="Email" value="amooonaabozina@gmail.com" href={MAILTO} accentColor="text-[#0f8a7d] dark:text-[#4ade80]" bgColor="bg-[#e6f6f4] dark:bg-[#4ade80]/10" />
               <SocialRow icon={<Linkedin className="h-4 w-4" />} label="LinkedIn" value="in/eman-gamal" href="https://www.linkedin.com/in/eman-gamal-29b9a9291" accentColor="text-[#0f8a7d] dark:text-[#4ade80]" bgColor="bg-[#e6f6f4] dark:bg-[#4ade80]/10" />
-              <SocialRow icon={<Palette className="h-4 w-4" />} label="Behance" value="behance.net/eman" href="https://www.behance.net/emyabozina" accentColor="text-[#e84a8a] dark:text-[#f472b6]" bgColor="bg-[#fff6f9] dark:bg-[#f472b6]/10" />
-              <SocialRow icon={<Instagram className="h-4 w-4" />} label="Instagram" value="@_amooona3_" href="https://www.instagram.com/eman_uiux/" accentColor="text-[#e84a8a] dark:text-[#f472b6]" bgColor="bg-[#fff6f9] dark:bg-[#f472b6]/10" />
+              <SocialRow icon={<Palette className="h-4 w-4" />} label="Behance" value="behance.net/eman" href="https://share.google/py2IKeZmZNZRQYs5q" accentColor="text-[#e84a8a] dark:text-[#f472b6]" bgColor="bg-[#fff6f9] dark:bg-[#f472b6]/10" />
+              <SocialRow icon={<Instagram className="h-4 w-4" />} label="Instagram" value="@_amooona3_" href="https://www.instagram.com/_amooona3_/" accentColor="text-[#e84a8a] dark:text-[#f472b6]" bgColor="bg-[#fff6f9] dark:bg-[#f472b6]/10" />
             </div>
 
           </div>
